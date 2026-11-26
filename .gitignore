@@ -1,0 +1,23 @@
+# Never commit challenge inputs or sensitive outputs
+*.pcap
+*.pcapng
+*.sr
+*.7z
+*.zip
+*.bin
+*.elf
+*.so
+flag.txt
+**/flag.txt
+*secret*
+*session*
+*cookie*
+.env
+.env.*
+/private/
+/data_private/
+/inputs/
+/outputs/
+__pycache__/
+*.pyc
+.DS_Store
